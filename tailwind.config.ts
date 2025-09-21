@@ -19,6 +19,20 @@ export default {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        
+        // Agri Apex brand colors
+        agri: {
+          dark: "hsl(var(--agri-dark))",
+          primary: "hsl(var(--agri-primary))",
+          light: "hsl(var(--agri-light))",
+          accent: "hsl(var(--agri-accent))",
+        },
+        
+        // Form specific colors
+        "input-bg": "hsl(var(--input-bg))",
+        "input-border": "hsl(var(--input-border))",
+        "input-placeholder": "hsl(var(--input-placeholder))",
+        
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",

@@ -1,9 +1,11 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { User, Mail, Lock, ArrowRight } from "lucide-react";
 
 export const LoginForm = () => {
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     username: "",
     email: "",
@@ -15,6 +17,10 @@ export const LoginForm = () => {
       ...prev,
       [field]: value
     }));
+  };
+
+  const handleLogin = () => {
+    navigate("/test-model");
   };
 
   return (
@@ -66,6 +72,7 @@ export const LoginForm = () => {
         <div className="pt-4">
           <Button 
             variant="default"
+            onClick={handleLogin}
             className="w-full h-12 bg-agri-accent hover:bg-agri-primary text-agri-dark font-medium rounded-lg transition-colors"
           >
             Login
